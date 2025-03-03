@@ -14,5 +14,19 @@ Sovellus on Pyhton 3.12 -versiolla kirjoitettu PySide6-sovellus. Se on muutettu 
 `lendingModules` | Hakemistossa on sovelluksen käyttämät Python-moduulit
 
 ## Moduulit
+Sovellusta varten on luotu moduulit, joita käytetään sekä asiakas- että hallintasovelluksessa. Moduulien nimet ja käyttötarkoitukset ilmenevät seuraavasta taulukosta:
+
+| Moduulin nimi | Käyttötarkoitus | 
+| --- | --- |
+`dbOperations.py` | Tietokantaoperaatiot: haku, lisäys, päivitys ja poisto
+`cipher.py` | Tietokantayhteyden salasanan salaus ja purkaminen
+
+## Tarvittavat kirjastot
+Sovellus käyttää PySide6:n kirjastoja käyttöliittymän tuottamiseen. Tietokantaoperaatioissa käytetään Psycopg2-kirjastoa ja salauksessa cryptography-kirjastoa. Tarkemmat tiedot ilmenevät requirements.txt tiedostosta.
+
+## Toimenpiteet repositorion kloonaamisen jälkeen
+Kun repositorio on kloonattu tai siitä on luotu fork, tehdään ohjelmointiympäristön vaatimat asetukset. Sovellus on kirjoitettu Python 3.12.3-versiolla. Sitä varten luodaan virtuaaliympäristö komennolla python -m venv venv. Jos koneessa on asennettuna oikea python versio, riittää, että virtuaaliympäristö aktivoidaan komennolla ./Activate.ps1 hakemistosssa venv\scipts. Jos koneessa on useampia Python-versioita virtuaaliympäristö luodaan komennolla py -3.12 -m venv venv. Virtuaali ympäristön aktivoinnin jälkeen on syytä varmistaa tilariviltä, että Visual Studio Code on ottanut tämän tulkin käyttöön. Jos aktivointi ei onnistu puuttuvien oikeuksien takia, suorita pääkäyttäjänä Powershell-komento Set-ExecutionPolicy -ExecutionPolicy RemoteSigned, joka mahdollistaa paikallisesti tallennettujen PowerShell-skriptien suorittamisen.
+
+Kun virtuaaliympäristö on luotu ja otettu käyttöön, asennetaan tarvittavat kirjastot komennolla pip install -r requirements.txt. Sovelluksen toiminta testataan suorittamalla administrative.py.
 
 
