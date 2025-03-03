@@ -68,7 +68,6 @@ ALTER TABLE IF EXISTS public.ryhma
     OWNER to postgres;
 
 REVOKE ALL ON TABLE public.ryhma FROM autolainaus;
-REVOKE ALL ON TABLE public.ryhma FROM autolainaus_opiskelija;
 
 GRANT INSERT, DELETE, UPDATE, SELECT ON TABLE public.ryhma TO autolainaus;
 
@@ -112,7 +111,6 @@ ALTER TABLE IF EXISTS public.lainaaja
     OWNER to postgres;
 
 REVOKE ALL ON TABLE public.lainaaja FROM autolainaus;
-REVOKE ALL ON TABLE public.lainaaja FROM autolainaus_opiskelija;
 
 GRANT INSERT, DELETE, UPDATE, SELECT ON TABLE public.lainaaja TO autolainaus;
 
