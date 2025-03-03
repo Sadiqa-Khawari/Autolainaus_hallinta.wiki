@@ -277,7 +277,7 @@ GRANT SELECT ON TABLE public.ajossa TO autolainaus;
 GRANT ALL ON TABLE public.ajossa TO postgres;
 ```
 
-# Vapaana-näkymä
+### Vapaana-näkymä
 
 ```sql
 -- View: public.vapaana
