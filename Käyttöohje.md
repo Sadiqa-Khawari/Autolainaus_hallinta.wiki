@@ -36,7 +36,7 @@ _Virheilmoitus, joka kertoo, että lainaajan tiedot ovat jo tietokannassa. Virhe
 
 ### Auton kuva
 
-Auton lisäämisen yhteydessä lisätään auton kuva. Sovelluksessa voidaan käyttää ´jpg`- ja `png`-kuvia. Sovellus etsii kuvia oletuksena käyttäjän `Kuvat`-kansiosta.
+Auton lisäämisen yhteydessä lisätään auton kuva. Sovelluksessa voidaan käyttää `jpg`- ja `png`-kuvia. Sovellus etsii kuvia oletuksena käyttäjän `Kuvat`-kansiosta.
 
 ![image](https://github.com/user-attachments/assets/54eac16f-bdac-4c2b-8d8a-360f7056af23)
 
@@ -47,8 +47,14 @@ Raporttit ovat suodatettavia näkymiä ajopäiväkirjaan. Tietokantaan talletuva
 _Raporttityypin valinta (1) mahdollistaa valinnan aikajärjestykseen lajitelluista ajotiedoista (`Ajopaivakirja`) tai autoittain lajitellusta ajopäiväkirjasta (`Autoittain`). Raporttjeja voi tarkastella tietystä päivämäärästä alkaen (2) ja haluttuun päivämäärään asti (3). Oletuksena rajaus on vuoden alusta kuluvaan päivään. Tarvittaessa tulokset voidaan rajata tietyyn henkilöön henkilötunnuksen perusteella (4), tai tiettyyn autoon rekisterinumeron perusteella (4). Sekä henkilö- että autorajoitusta voi käyttää samanaikaisesti. Yhdessä aikarajausten kanssa voidaan selvittää esim. tietyn auton käyttöä haluttuna päivänä._
 
 ## Käyttäjien ja autojen poistaminen
+Käyttäjän tai auton voi poistaa ainoasttan silloin, kun tietokannassa ei ole lainaustapahtumia, joissa auto tai käyttäja olisi osallisena. Tästä syystä käyttäjien ja ajoneuvojen poistaminen tehdään vasta ajopäiväkirjojen arkistoinen jälkeen. Arkistointi tehdään tietokannan hallintajärjestemän kautta ja siitä vasta ajopäiväkirjojen arkistoinnin jälkeen. Arkistointi tehdään tietokannan hallintajärjestemän kautta ja siitä vastaa tietokannan pääkäyttäjä.
 
-![image](https://github.com/user-attachments/assets/12fd96ca-b7d3-4914-9850-251bb7d8bfa2)
+![image](https://github.com/user-attachments/assets/72d567f6-d949-4161-921d-5441c3173b11)
 
-![image](https://github.com/user-attachments/assets/a8731885-6479-4e53-86e9-feaf22a07c85)
+_Käyttäjä poistetaan valitsemalla jokin solu käyttäjän riviltä (1) ja painamalla sen jälkeen `Poista`-painiketta (2)._
+
+![image](https://github.com/user-attachments/assets/03f5363c-ef5f-49f5-8270-a3a89ce38ddb)
+
+_Ajoneuvo poistetaan valitsemalla jokin solu auton riviltä (1) ja painamalla sen jälkeen `Poista`-painiketta (2)._
+
 
