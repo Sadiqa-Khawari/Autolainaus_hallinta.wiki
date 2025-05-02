@@ -36,14 +36,14 @@ _Virheilmoitus, joka kertoo, että lainaajan tiedot ovat jo tietokannassa. Virhe
 Autosta syötetään merkki- ja mallitiedot sekä henkilömäärä, mukaanlukien kuljettaja. Automaattivaihteistolla varustetuissa autoissa rastitetaan ko. vaihtoehto. Lisätietona merkitään auton vastuuhenkilön nimi. Sen ei tarvitse olla tietokannassa, vaan kyseessä on vapaamuotoinen tieto. Ruudun alareunassa olevassa taulukossa näkyvät aiemmin syötettyjen ajoneuvojen tiedot 
 
 ![image](https://github.com/user-attachments/assets/7df0f930-d03c-464f-9938-ffd824580bc6)
-_Ajoneuvon perustiedot (1), kuvan lisäyspainike (2), ajoneuvon kuva (3) ja tallennuspainike (4)
+_Ajoneuvon perustiedot (1), kuvan lisäyspainike (2), ajoneuvon kuva (3) ja tallennuspainike (4)_
 
 ### Auton kuva
 
 Auton lisäämisen yhteydessä lisätään auton kuva. Sovelluksessa voidaan käyttää `jpg`- ja `png`-kuvia. Sovellus etsii kuvia oletuksena käyttäjän `Kuvat`-kansiosta.
 
 ![image](https://github.com/user-attachments/assets/df1063bc-8aff-429c-8d9a-51f50c8a774f)
-_Valitse auton kuva (1) ja paina avaa-painiketta (2). Ohjelma etsii kuvia oletuksena käyttänä Kuvat-kansiosta.
+_Valitse auton kuva (1) ja paina avaa-painiketta (2). Ohjelma etsii kuvia oletuksena käyttänä Kuvat-kansiosta._
 
 ## Raportit
 Raporttit ovat suodatettavia näkymiä ajopäiväkirjaan. Tietokantaan talletuvat autojen lainaus- ja palautusajat sekä kenellä auto on ollut käytössä. Raporttisivu näyttää seuraavalta:
