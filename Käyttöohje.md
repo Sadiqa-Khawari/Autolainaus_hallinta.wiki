@@ -1,6 +1,8 @@
 # Autolainaussovelluksen hallintakäyttöliittymä
 
-Hallintakäyttöliittymästä syötetään autoa lainaavien opiskelijoiden ja henkilökunnan tiedot sekä autojen tiedot. Ne tallentuva tietokantaan, josta saadaan lainauskäyttöliittymän kautta syötetyt ajopäiväkirjatiedot.
+Hallintakäyttöliittymästä syötetään autoa lainaavien opiskelijoiden ja henkilökunnan tiedot sekä autojen tiedot. Ne tallentuva tietokantaan, josta saadaan lainauskäyttöliittymän kautta syötetyt ajopäiväkirjatiedot. Sovelluksen käyttölittymä koostuu sivuista ja valikkoriviltä päästään muuttamaan sovelluksen asetuksia ja lukemaan käyttöohjetta.
+
+![image](https://github.com/user-attachments/assets/a3d2768e-a7ba-45f0-879b-4e4adf585629)
 
 ## Sovelluksen käyttöönotto
 
