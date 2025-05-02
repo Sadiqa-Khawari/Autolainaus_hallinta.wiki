@@ -8,7 +8,7 @@ Hallintakäyttöliittymästä syötetään autoa lainaavien opiskelijoiden ja he
 
 Ennen sovelluksen käyttöönottoa tarvitaan tiedot tietokantapalvelimen asetuksista. Ne saa sovelluksen ylläpitäjältä. Asetukset löytyvät `Asetukset`-valikosta:
 
-![image](https://github.com/user-attachments/assets/09f75b93-5dc7-4f7c-8d21-737c28a68551)
+![image](https://github.com/user-attachments/assets/ea88c6c1-26f4-4c61-a58f-dffc845d7177)
 
 _Asetukset avataan avaamalla Asetus-valikosta (1) Muokkaa... (2)._
 
