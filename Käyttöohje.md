@@ -33,14 +33,17 @@ Jos henkilön tiedot ovat jo olemassa, ohjelma antaa virheilmoituksen:
 _Virheilmoitus, joka kertoo, että lainaajan tiedot ovat jo tietokannassa. Virheimoitus kuitataan painamalla `OK`-painiketta (1). Jos haluaa teknisen selityksen virheen syystä, se saadaan painikkeell (2), jonka nimi on `Show Details....` Se näyttää ruudun jossa on tietokantapalvelimen antama englannin kielinen virheilmoitus. Sen saa piiloon painamalla painiketta `Hide Details` (2)._
 
 ## Autojen lisäminen
+Autosta syötetään merkki- ja mallitiedot sekä henkilömäärä, mukaanlukien kuljettaja. Automaattivaihteistolla varustetuissa autoissa rastitetaan ko. vaihtoehto. Lisätietona merkitään auton vastuuhenkilön nimi. Sen ei tarvitse olla tietokannassa, vaan kyseessä on vapaamuotoinen tieto. Ruudun alareunassa olevassa taulukossa näkyvät aiemmin syötettyjen ajoneuvojen tiedot 
 
-![image](https://github.com/user-attachments/assets/6ed06260-8062-4e36-9df6-9ebf1ee1d12d)
+![image](https://github.com/user-attachments/assets/7df0f930-d03c-464f-9938-ffd824580bc6)
+_Ajoneuvon perustiedot (1), kuvan lisäyspainike (2), ajoneuvon kuva (3) ja tallennuspainike (4)
 
 ### Auton kuva
 
 Auton lisäämisen yhteydessä lisätään auton kuva. Sovelluksessa voidaan käyttää `jpg`- ja `png`-kuvia. Sovellus etsii kuvia oletuksena käyttäjän `Kuvat`-kansiosta.
 
-![image](https://github.com/user-attachments/assets/54eac16f-bdac-4c2b-8d8a-360f7056af23)
+![image](https://github.com/user-attachments/assets/df1063bc-8aff-429c-8d9a-51f50c8a774f)
+_Valitse auton kuva (1) ja paina avaa-painiketta (2). Ohjelma etsii kuvia oletuksena käyttänä Kuvat-kansiosta.
 
 ## Raportit
 Raporttit ovat suodatettavia näkymiä ajopäiväkirjaan. Tietokantaan talletuvat autojen lainaus- ja palautusajat sekä kenellä auto on ollut käytössä. Raporttisivu näyttää seuraavalta:
@@ -51,12 +54,11 @@ _Raporttityypin valinta (1) mahdollistaa valinnan aikajärjestykseen lajitelluis
 ## Käyttäjien ja autojen poistaminen
 Käyttäjän tai auton voi poistaa ainoasttan silloin, kun tietokannassa ei ole lainaustapahtumia, joissa auto tai käyttäja olisi osallisena. Tästä syystä käyttäjien ja ajoneuvojen poistaminen tehdään vasta ajopäiväkirjojen arkistoinen jälkeen. Arkistointi tehdään tietokannan hallintajärjestemän kautta ja siitä vasta ajopäiväkirjojen arkistoinnin jälkeen. Arkistointi tehdään tietokannan hallintajärjestemän kautta ja siitä vastaa tietokannan pääkäyttäjä.
 
-![image](https://github.com/user-attachments/assets/72d567f6-d949-4161-921d-5441c3173b11)
+![image](https://github.com/user-attachments/assets/f5280755-89cb-492c-a671-15c914eafd65)
 
 _Käyttäjä poistetaan valitsemalla jokin solu käyttäjän riviltä (1) ja painamalla sen jälkeen `Poista`-painiketta (2)._
 
-![image](https://github.com/user-attachments/assets/03f5363c-ef5f-49f5-8270-a3a89ce38ddb)
-
+![image](https://github.com/user-attachments/assets/beaccb86-5982-43b3-a480-770b97ebb050)
 _Ajoneuvo poistetaan valitsemalla jokin solu auton riviltä (1) ja painamalla sen jälkeen `Poista`-painiketta (2)._
 
 
