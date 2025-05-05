@@ -358,3 +358,9 @@ Tietokantapalvelimen toiminta voidaan testata syöttämällä Rasekon autot:
 * FNK-129 Ford Transit Courier pakettiauto 2 hlö
 * FPB-343 Mini Cooper henkilöauto 4 hlö, automaatti
 * OXZ-915 Volkswagen Golf henkilöauto 5 hlö, automaatti
+
+# Toimenpiteet käyttöliittymän asennuksen jälkeen.
+Kun sovellus on asennettu joko asennusohjelman avulla tai pakatusta tiedostosta, käyttäjälle on annettava muokkausoikeudet asetustiedostoon `settings.json` ja auton kuvaan `currentCar.png`. Jos asennus tehdään `Program Files`-hakemistoon käyttöoikeusmuutos tarvitaan. Jos asennus tehdään käyttäjän profiiliin kuuluvaan hakemistoon oikeuspäivitystä ei tarvita.
+ https://github.com/TiViOpetus/Autolainaus_hallinta/blob/main/docs/pictures/userRights.png
+
+_Esimerkissä toimialueen käyttäjille on annettu `modify`-oikeudet `settings.json`-tiedostoon._
