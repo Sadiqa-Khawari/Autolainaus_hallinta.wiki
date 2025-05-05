@@ -1,5 +1,5 @@
 ## Sovelluksen rakenne
-Sovellus on Pyhton 3.12 -versiolla kirjoitettu PySide6-sovellus. Se on muutettu ajettavaksi tiedostoksi PyInstaller-ohjelmalla ja siitä on tehty NSIS-asennuspaketti. Sovelluksen lähdekoodi on tallennettu tähän repositoriioon. Mukana ovat myös PyInstallerin ja NSIS:n konfiguraatiotiedostot. Lähdekoodi koostuu seuraavista tiedostoista ja hakemistoista:
+Sovellus on **Pyhton 3.12** -versiolla kirjoitettu **PySide6**-sovellus. Se on muutettu ajettavaksi tiedostoksi **PyInstaller**-ohjelmalla ja siitä on tehty **NSIS**-asennuspaketti. Sovelluksen lähdekoodi on tallennettu tähän repositoriioon. Mukana ovat myös PyInstallerin ja NSIS:n konfiguraatiotiedostot. Lähdekoodi koostuu seuraavista tiedostoista ja hakemistoista:
 
 `Tiedosto tai hakemisto` | Käyttötarkoitus
 |--- | ---| 
@@ -32,7 +32,7 @@ Kun virtuaaliympäristö on luotu ja otettu käyttöön, asennetaan tarvittavat 
 
 ## Sovelluksen muuttaminen ajettavaksi tiedostoksi
 
-Sovellusta voidaan käyttää suoraan lähdekoodista Python-tulkin avulla. Jakelua varten se kannattaa kuitenkin muuttaa ajettavaksi tiedostoksi. Muunnos tehdään PyInstaller-ohjelmalla. Ohjelma asennetaan komennolla `pip install -U pyinstaller`. Qt-sovelluksen pääohjelma esikäännetään, jolloin luodaan tarvittavat hakemistot ja konfiguraatiotiedosto tulevia käännöksiä varten. administrative.py käännetään komennolla `pyinstaller administrative.py`.
+Sovellusta voidaan käyttää suoraan lähdekoodista Python-tulkin avulla. Jakelua varten se kannattaa kuitenkin muuttaa ajettavaksi tiedostoksi. Muunnos tehdään **PyInstaller**-ohjelmalla. Ohjelma asennetaan komennolla `pip install -U pyinstaller`. Qt-sovelluksen pääohjelma esikäännetään, jolloin luodaan tarvittavat hakemistot ja konfiguraatiotiedosto tulevia käännöksiä varten. administrative.py käännetään komennolla `pyinstaller administrative.py`.
 
 Esikäännös luo kansiot `dist` ja `build`, johon sovellus käännetään. Myöhempiä käännöksiä varten luodaan `.spec`-tiedosto. Seuraavassa esimerkissä on `administrative.spec`-tiedoston sisältö:
 
@@ -94,7 +94,7 @@ Sovellus ei kuitenkaan aina osaa hakea tiedostoja `_internal`-kansiosta. Autolai
 # Asennusohjelman rakentaminen
 Sovelluksen asentaminen tapahtuu NSIS-ohjelman avulla. Repostioriossa on `template.nsi`-skripti, joka sisältää tarvittavat tiedot varsinaisen asennukskriptin rakentamiseen. Varsinainen asennusskripti on `administrative.nsi`. Asiakasohjelman repositoriossa (https://github.com/TiViOpetus/Autolainaus_Asiakas) on vastaavat asennusskriptit.
 
-Asennuskripti käännetään asennusohjelmaksi joko NSIS-ohjelmassa valitsemalla **Compile NSI scripts**. Sovellukselle voi myös tehdä yksinkertaisen asennuspaketin kopioimalla repositoroion `dist\administrative`-hakemiston sisällön ja tekemällä siitä zip-pakatun tiedoston ja käyttämällä NSIS-ohjelman tominitoa `Installer based on .ZIP file`.
+Asennuskripti käännetään asennusohjelmaksi joko NSIS-ohjelmassa valitsemalla **Compile NSI scripts**. Sovellukselle voi myös tehdä yksinkertaisen asennuspaketin kopioimalla repositoroion `dist\administrative`-hakemiston sisällön ja tekemällä siitä **zip**-pakatun tiedoston ja käyttämällä NSIS-ohjelman tominitoa `Installer based on .ZIP file`.
 
 # Asennuksen jälkeen suoritettavat käyttöoikeusmuutokset 
 Jos sovellus asennetaan `Program Files`-hakemistoon käyttäjällä ei ole oikeutta muokata tiedostoja. Hän tarvitsee kuitenkin oikeuden asetusten muuttamiseen `settings.json`-tiedostoon ja ajoneuvon kuvan päivittämiseen `currentCar.png`-tiedostoon. Oikeudet voidaan antaa joko käsin tai seuraavan komentojonon avulla:
