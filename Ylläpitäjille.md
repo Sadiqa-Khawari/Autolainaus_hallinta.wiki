@@ -384,7 +384,7 @@ CREATE TABLE IF NOT EXISTS public.siirto
     sukunimi character varying(50),
     otto timestamp without time zone,
     palautus timestamp without time zone
-)
+);
 
 ALTER TABLE IF EXISTS public.siirto
     OWNER to postgres;
